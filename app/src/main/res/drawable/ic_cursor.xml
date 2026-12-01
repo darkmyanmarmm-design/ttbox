@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arrow tip sits at (3,3) of the 32x32 viewport: MainActivity uses that as the hotspot. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M3,3 L3,25 L9,19.5 L13.5,29 L17.5,27.2 L13.2,17.8 L21.5,17.8 Z"
+        android:strokeColor="#FE2C55"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2" />
+</vector>
